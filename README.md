@@ -1,4 +1,10 @@
 🚀 OpenAI Starter Project
+
+
+
+
+
+
 This is a boilerplate Next.js project designed to quickly get started with building applications that integrate with the OpenAI API.
 
 🛠️ Getting Started
